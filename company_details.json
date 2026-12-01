@@ -30548,6 +30548,71 @@
     "scraped_at": "2026-11-25 13:51:24"
   },
   {
+    "place_id": "ChIJkc9vivQRrjsR6gsj5gxNrVg",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJkc9vivQRrjsR6gsj5gxNrVg",
+      "name": "TechSquadTeam - Home Cleaning and Pest Control Services @ Your Doorstep",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "6th Floor, Plot No-118, Neil Rao Towers, Phase-1, Rd Number 3, Vijayanagar, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066, India",
+      "pincode": "560066",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru Whitefield",
+      "coordinates": {
+        "latitude": "12.9780638",
+        "longitude": "77.7249736"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=6389848164104604650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4.5",
+      "reviews": "5721",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "077950 01555",
+      "phone_type": "Mobile",
+      "whatsapp_number": "917795001555",
+      "whatsapp_click_to_chat": "https://wa.me/917795001555?text=Hi%20TechSquadTeam%20-%20Home%20Cleaning%20and%20Pest%20Control%20Services%20%40%20Your%20Doorstep%2C%0ATook%20a%20look%20at%20your%20website%20in%20Bengaluru.%20You%20have%20great%20reviews%2C%20but%20the%20site%20is%20missing%201-click%20WhatsApp%20quote%20buttons%20and%20mobile%20optimization%20%28no%20direct%20WhatsApp%20contact%20widget%3B%20outdated%20footer%20copyright%20%282023%29%29.%0A%0ACheck%20how%20modern%20CCTV%20sites%20convert%20mobile%20visitors%3A%20https%3A//atryasolutions.netlify.app/%0AWe%20also%20provide%20an%20AMC%20technician%20management%20panel%3A%20https%3A//atryasolutions.netlify.app/admin%0A%0AOpen%20for%20a%20quick%2010-min%20walkthrough%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [
+        "+91-9355739395",
+        "7349703889",
+        "7952282476"
+      ],
+      "emails": [
+        "support@techsquadteam.com"
+      ],
+      "website": "https://techsquadteam.com/bangalore",
+      "domain": "techsquadteam.com",
+      "social_media": {
+        "facebook": "https://www.facebook.com/TechSquadServices/",
+        "instagram": "https://www.instagram.com/techsquadteam/",
+        "linkedin": "https://www.linkedin.com/company/techsquadteam",
+        "youtube": "https://www.youtube.com/channel/UCREz2ilQtCIjBrjZTsM2aNQ",
+        "twitter": "https://twitter.com/techsquadteamin"
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "Medium",
+      "need_score": 25,
+      "site_status": "needs_upgrade",
+      "segment": "outdated_site",
+      "audit_issues": "no direct WhatsApp contact widget; outdated footer copyright (2023)",
+      "ssl_status": "valid_https",
+      "mobile_friendly": "Yes",
+      "page_speed_sec": "1.32",
+      "has_enquiry_form": "Yes",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "Custom / HTML",
+      "copyright_year": "2023"
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi TechSquadTeam - Home Cleaning and Pest Control Services @ Your Doorstep,\nTook a look at your website in Bengaluru. You have great reviews, but the site is missing 1-click WhatsApp quote buttons and mobile optimization (no direct WhatsApp contact widget; outdated footer copyright (2023)).\n\nCheck how modern CCTV sites convert mobile visitors: https://atryasolutions.netlify.app/\nWe also provide an AMC technician management panel: https://atryasolutions.netlify.app/admin\n\nOpen for a quick 10-min walkthrough? - Atrya Solutions",
+      "email_subject": "Upgrading customer quote conversion for TechSquadTeam - Home Cleaning and Pest Control Services @ Your Doorstep",
+      "email_body": "Hi TechSquadTeam - Home Cleaning and Pest Control Services @ Your Doorstep Team,\n\nI checked out your website while researching CCTV providers in Bengaluru. You have solid customer ratings, but the site could capture significantly more inquiries with a direct WhatsApp quote widget and mobile lead forms (no direct WhatsApp contact widget; outdated footer copyright (2023)).\n\nWe build high-converting setups specifically for security installers:\n👉 Customer Website Demo: https://atryasolutions.netlify.app/\n👉 Technician & AMC Renewal Admin: https://atryasolutions.netlify.app/admin\n\nWould you be open to a quick 10-minute walkthrough to see the upgrade?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-01 22:12:51"
+  },
+  {
     "place_id": "ChIJQya--IARrjsRaXs4AWOcvNU",
     "outreach_status": "PITCH_DRAFTED",
     "company_profile": {
@@ -45392,5 +45457,70 @@
       "email_body": "Hi Tech Care Technology Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
     },
     "scraped_at": "2026-11-25 13:51:24"
+  },
+  {
+    "place_id": "ChIJa-qj3PZrrjsRKW8OPPZw0K8",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJa-qj3PZrrjsRKW8OPPZw0K8",
+      "name": "Max Vision Techno Solutions",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "669, Anjanapura Main Rd, near sri Rama Hanuman temple, Anjanapura Village, Anjanapura, Bengaluru, Karnataka 560108, India",
+      "pincode": "560108",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru",
+      "coordinates": {
+        "latitude": "12.8619149",
+        "longitude": "77.5626781"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=12668749954665049897&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "5",
+      "reviews": "65",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "090192 62189",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919019262189",
+      "whatsapp_click_to_chat": "https://wa.me/919019262189?text=Hi%20Max%20Vision%20Techno%20Solutions%2C%0ASaw%20your%20website%20in%20Bengaluru%E2%80%94looks%20solid%21%20How%20does%20your%20team%20currently%20manage%20annual%20maintenance%20contracts%20%28AMCs%29%2C%20warranty%20tracking%2C%20and%20technician%20dispatch%3F%0A%0AWe%20built%20a%20specialized%20operations%20panel%20for%20CCTV%20installers%3A%20https%3A//atryasolutions.netlify.app/admin%0AAutomates%20renewal%20alerts%20and%20job%20dispatch.%0A%0AWorth%20a%20quick%2010-min%20look%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [
+        "+91 9019262189",
+        "+919019262189",
+        "9019262189"
+      ],
+      "emails": [
+        "maxvision.techno@gmail.com"
+      ],
+      "website": "https://maxvisiontechno.com/",
+      "domain": "maxvisiontechno.com",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "Medium",
+      "need_score": 0,
+      "site_status": "healthy",
+      "segment": "amc_operations",
+      "audit_issues": "website appears functional and updated",
+      "ssl_status": "valid_https",
+      "mobile_friendly": "Yes",
+      "page_speed_sec": "1.26",
+      "has_enquiry_form": "Yes",
+      "has_whatsapp_widget": "Yes",
+      "cms_platform": "WordPress",
+      "copyright_year": "2026"
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Max Vision Techno Solutions,\nSaw your website in Bengaluru—looks solid! How does your team currently manage annual maintenance contracts (AMCs), warranty tracking, and technician dispatch?\n\nWe built a specialized operations panel for CCTV installers: https://atryasolutions.netlify.app/admin\nAutomates renewal alerts and job dispatch.\n\nWorth a quick 10-min look? - Atrya Solutions",
+      "email_subject": "AMC Renewals & Technician Dispatch Panel for Max Vision Techno Solutions",
+      "email_body": "Hi Max Vision Techno Solutions Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-01 22:12:51"
   }
 ]
