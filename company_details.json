@@ -41770,6 +41770,71 @@
     "scraped_at": "2026-12-11 20:26:06"
   },
   {
+    "place_id": "ChIJCTAO144VrjsRaBt-UnhFSIU",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJCTAO144VrjsRaBt-UnhFSIU",
+      "name": "S4T INDIA Security And Solutions",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "3rd Floor, 94, Sadar Patrappa Rd, behind sharda theatre, Halsurpete, Nagarathpete, Bengaluru, Karnataka 560002, India",
+      "pincode": "560002",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru SP Road",
+      "coordinates": {
+        "latitude": "12.964769599999999",
+        "longitude": "77.5844594"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=9604002588449971048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "5",
+      "reviews": "3",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "",
+      "phone_type": "None",
+      "whatsapp_number": "",
+      "whatsapp_click_to_chat": "",
+      "alternate_phones": [
+        "+91 9353919299",
+        "+919353919299"
+      ],
+      "emails": [
+        "s4tindia@gmail.com",
+        "your@email.com"
+      ],
+      "website": "https://s4tindia.com/",
+      "domain": "s4tindia.com",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "Medium",
+      "need_score": 10,
+      "site_status": "healthy",
+      "segment": "amc_operations",
+      "audit_issues": "no direct WhatsApp contact widget",
+      "ssl_status": "valid_https",
+      "mobile_friendly": "Yes",
+      "page_speed_sec": "0.37",
+      "has_enquiry_form": "Yes",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "Custom / HTML",
+      "copyright_year": "2026"
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi S4T INDIA Security And Solutions,\nSaw your website in Bengaluru—looks solid! How does your team currently manage annual maintenance contracts (AMCs), warranty tracking, and technician dispatch?\n\nWe built a specialized operations panel for CCTV installers: https://atryasolutions.netlify.app/admin\nAutomates renewal alerts and job dispatch.\n\nWorth a quick 10-min look? - Atrya Solutions",
+      "email_subject": "AMC Renewals & Technician Dispatch Panel for S4T INDIA Security And Solutions",
+      "email_body": "Hi S4T INDIA Security And Solutions Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-12 19:14:04"
+  },
+  {
     "place_id": "cid_16943958218051604871",
     "outreach_status": "PITCH_DRAFTED",
     "company_profile": {
