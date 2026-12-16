@@ -17464,6 +17464,124 @@
     "scraped_at": "2026-12-14 20:22:34"
   },
   {
+    "place_id": "ChIJV8TXEtAXrjsRmkK0le3CKwE",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJV8TXEtAXrjsRmkK0le3CKwE",
+      "name": "CCTV Security Systems",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "14, Pottery Rd, Richards Town, Bengaluru, Karnataka 560005, India",
+      "pincode": "560005",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru Jayanagar",
+      "coordinates": {
+        "latitude": "13.0020901",
+        "longitude": "77.6178758"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=84375343711142554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4",
+      "reviews": "1",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "",
+      "phone_type": "None",
+      "whatsapp_number": "",
+      "whatsapp_click_to_chat": "",
+      "alternate_phones": [],
+      "emails": [],
+      "website": "",
+      "domain": "",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "High",
+      "need_score": 100,
+      "site_status": "no_website",
+      "segment": "no_website",
+      "audit_issues": "No official website (relies only on directories or social media)",
+      "ssl_status": "none",
+      "mobile_friendly": "No",
+      "page_speed_sec": "0.0",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "None",
+      "copyright_year": ""
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi CCTV Security Systems,\nNoticed your security systems store in Bengaluru has strong footfall, but no dedicated web portal for wholesale and installer inquiries!\n\nWe set up branded digital product catalogs with direct WhatsApp quote buttons:\n👉 Customer Website: https://atryasolutions.netlify.app/\n👉 Warranty & Technician Dispatch Admin: https://atryasolutions.netlify.app/admin\n\nWorth a quick 10-min walkthrough? - Atrya Solutions",
+      "email_subject": "Online Dealer Catalog & Dispatch Panel for CCTV Security Systems",
+      "email_body": "Hi CCTV Security Systems Management,\n\nI came across your security systems store in Bengaluru. While you have great local reputation, potential buyers searching Google for CCTV wholesale pricing and package installation cannot find an official portal.\n\nWe build complete digital setups for security dealers:\n👉 Interactive Website with 1-click WhatsApp Quotes: https://atryasolutions.netlify.app/\n👉 Warranty & Technician Dispatch Admin: https://atryasolutions.netlify.app/admin\n\nCould we connect for a brief 10-minute walkthrough this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-16 00:01:33"
+  },
+  {
+    "place_id": "ChIJtQ_a6-2V5zsRawZafIdyBxY",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJtQ_a6-2V5zsRawZafIdyBxY",
+      "name": "Shagun Ventures",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "Shop No 3, Basement, Tilson Market, Kalyan Ambernath Rd, Press Bazar, Ulhasnagar, Maharashtra 421002, India",
+      "pincode": "421002",
+      "city": "Mumbai",
+      "search_zone": "Mumbai",
+      "coordinates": {
+        "latitude": "19.2282467",
+        "longitude": "73.16053649999999"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=1587363319903815275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4.9",
+      "reviews": "36",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "090964 85737",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919096485737",
+      "whatsapp_click_to_chat": "https://wa.me/919096485737?text=Hi%20Shagun%20Ventures%2C%0ANoticed%20your%20security%20systems%20store%20in%20Mumbai%20has%20strong%20footfall%2C%20but%20no%20dedicated%20web%20portal%20for%20wholesale%20and%20installer%20inquiries%21%0A%0AWe%20set%20up%20branded%20digital%20product%20catalogs%20with%20direct%20WhatsApp%20quote%20buttons%3A%0A%F0%9F%91%89%20Customer%20Website%3A%20https%3A//atryasolutions.netlify.app/%0A%F0%9F%91%89%20Warranty%20%26%20Technician%20Dispatch%20Admin%3A%20https%3A//atryasolutions.netlify.app/admin%0A%0AWorth%20a%20quick%2010-min%20walkthrough%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [],
+      "emails": [],
+      "website": "",
+      "domain": "",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "High",
+      "need_score": 100,
+      "site_status": "no_website",
+      "segment": "no_website",
+      "audit_issues": "No official website (relies only on directories or social media)",
+      "ssl_status": "none",
+      "mobile_friendly": "No",
+      "page_speed_sec": "0.0",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "None",
+      "copyright_year": ""
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Shagun Ventures,\nNoticed your security systems store in Mumbai has strong footfall, but no dedicated web portal for wholesale and installer inquiries!\n\nWe set up branded digital product catalogs with direct WhatsApp quote buttons:\n👉 Customer Website: https://atryasolutions.netlify.app/\n👉 Warranty & Technician Dispatch Admin: https://atryasolutions.netlify.app/admin\n\nWorth a quick 10-min walkthrough? - Atrya Solutions",
+      "email_subject": "Online Dealer Catalog & Dispatch Panel for Shagun Ventures",
+      "email_body": "Hi Shagun Ventures Management,\n\nI came across your security systems store in Mumbai. While you have great local reputation, potential buyers searching Google for CCTV wholesale pricing and package installation cannot find an official portal.\n\nWe build complete digital setups for security dealers:\n👉 Interactive Website with 1-click WhatsApp Quotes: https://atryasolutions.netlify.app/\n👉 Warranty & Technician Dispatch Admin: https://atryasolutions.netlify.app/admin\n\nCould we connect for a brief 10-minute walkthrough this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-16 00:01:33"
+  },
+  {
     "place_id": "ChIJEeVJTmUVrjsRGy_6nJzHAp8",
     "outreach_status": "PITCH_DRAFTED",
     "company_profile": {
@@ -22418,6 +22536,65 @@
       "email_body": "Hi Indus Cartel Pvt ltd Team,\n\nI was looking up security providers in Mumbai and tried visiting your website (induscartel.com).\n\nI noticed visitors are running into an issue: website unreachable (ConnectTimeout). When customers see an error or security warning, they immediately go to a competitor.\n\nAt Atrya Solutions, we build high-converting websites for CCTV & security dealers:\n👉 Live Demo: https://atryasolutions.netlify.app/\n👉 Ops & AMC Panel: https://atryasolutions.netlify.app/admin\n\nWe'd love to offer a free revamp to get your digital presence fixed and capturing leads. Open for a brief 10-minute call this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
     },
     "scraped_at": "2026-12-07 14:37:05"
+  },
+  {
+    "place_id": "ChIJtaQ9R-eV5zsRgZZ3T_ulJrg",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJtaQ9R-eV5zsRgZZ3T_ulJrg",
+      "name": "G Brothers Digital",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "Shop2, Suresh Patil Building, Balaji Mandir Rd, near Sarovar Bar, Dombivli, Gograswadi, Dombivli East, Dombivali, Kalyan, Maharashtra 421201, India",
+      "pincode": "421201",
+      "city": "Mumbai",
+      "search_zone": "Mumbai",
+      "coordinates": {
+        "latitude": "19.208093299999998",
+        "longitude": "73.0970917"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=13269475850882356865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4.7",
+      "reviews": "13",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "088985 39013",
+      "phone_type": "Mobile",
+      "whatsapp_number": "918898539013",
+      "whatsapp_click_to_chat": "https://wa.me/918898539013?text=Hi%20G%20Brothers%20Digital%2C%0AChecked%20your%20website%20%28floral-wood-62e6.gbothersdigital.workers.dev%29%20in%20Mumbai%20and%20noticed%20it%27s%20currently%20showing%20an%20issue%20%28website%20unreachable%20%28ConnectionError%29%29%2C%20causing%20potential%20customers%20to%20bounce%21%0A%0AWe%20build%20fast%2C%20secure%20mobile%20sites%20with%20instant%20WhatsApp%20quote%20buttons%3A%20https%3A//atryasolutions.netlify.app/%0AWe%27re%20offering%20a%20free%20revamp%20to%20get%20your%20site%20back%20to%20converting%20leads.%0A%0AOpen%20for%20a%20quick%2010-min%20chat%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [],
+      "emails": [],
+      "website": "https://floral-wood-62e6.gbothersdigital.workers.dev/",
+      "domain": "floral-wood-62e6.gbothersdigital.workers.dev",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "High",
+      "need_score": 85,
+      "site_status": "unreachable",
+      "segment": "broken_or_insecure",
+      "audit_issues": "website unreachable (ConnectionError)",
+      "ssl_status": "none",
+      "mobile_friendly": "No",
+      "page_speed_sec": "0.0",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "None",
+      "copyright_year": ""
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi G Brothers Digital,\nChecked your website (floral-wood-62e6.gbothersdigital.workers.dev) in Mumbai and noticed it's currently showing an issue (website unreachable (ConnectionError)), causing potential customers to bounce!\n\nWe build fast, secure mobile sites with instant WhatsApp quote buttons: https://atryasolutions.netlify.app/\nWe're offering a free revamp to get your site back to converting leads.\n\nOpen for a quick 10-min chat? - Atrya Solutions",
+      "email_subject": "Fixing G Brothers Digital website (website unreachable (ConnectionError)) + Free Revamp",
+      "email_body": "Hi G Brothers Digital Team,\n\nI was looking up security providers in Mumbai and tried visiting your website (floral-wood-62e6.gbothersdigital.workers.dev).\n\nI noticed visitors are running into an issue: website unreachable (ConnectionError). When customers see an error or security warning, they immediately go to a competitor.\n\nAt Atrya Solutions, we build high-converting websites for CCTV & security dealers:\n👉 Live Demo: https://atryasolutions.netlify.app/\n👉 Ops & AMC Panel: https://atryasolutions.netlify.app/admin\n\nWe'd love to offer a free revamp to get your digital presence fixed and capturing leads. Open for a brief 10-minute call this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-16 00:01:33"
   },
   {
     "place_id": "ChIJXXm2R2k8rjsRD7vpyKyK8hU",
@@ -39977,6 +40154,132 @@
       "email_body": "Hi JANANI SECURITY SERVICE Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
     },
     "scraped_at": "2026-12-07 14:37:05"
+  },
+  {
+    "place_id": "ChIJywgxPcy35zsRLK3_7N4yKzk",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJywgxPcy35zsRLK3_7N4yKzk",
+      "name": "Varsha Enterprises / CCTV Installation Services",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "shop number 99, Sunrays Shopping Centre, Kandivali, charkop Market, Kandivali West, Mumbai, Maharashtra 400067, India",
+      "pincode": "400067",
+      "city": "Mumbai",
+      "search_zone": "Mumbai",
+      "coordinates": {
+        "latitude": "19.2160819",
+        "longitude": "72.8283766"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=4119442217200758060&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "5",
+      "reviews": "15",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "098191 03197",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919819103197",
+      "whatsapp_click_to_chat": "https://wa.me/919819103197?text=Hi%20Varsha%20Enterprises%20/%20CCTV%20Installation%20Services%2C%0ASaw%20your%20website%20in%20Mumbai%E2%80%94looks%20solid%21%20How%20does%20your%20team%20currently%20manage%20annual%20maintenance%20contracts%20%28AMCs%29%2C%20warranty%20tracking%2C%20and%20technician%20dispatch%3F%0A%0AWe%20built%20a%20specialized%20operations%20panel%20for%20CCTV%20installers%3A%20https%3A//atryasolutions.netlify.app/admin%0AAutomates%20renewal%20alerts%20and%20job%20dispatch.%0A%0AWorth%20a%20quick%2010-min%20look%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [
+        "+919819103197"
+      ],
+      "emails": [
+        "ashabhoite403@gmail.com",
+        "your@email.com"
+      ],
+      "website": "https://varsha-enterprise.com/",
+      "domain": "varsha-enterprise.com",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "Medium",
+      "need_score": 15,
+      "site_status": "healthy",
+      "segment": "amc_operations",
+      "audit_issues": "no online enquiry or quote form",
+      "ssl_status": "valid_https",
+      "mobile_friendly": "Yes",
+      "page_speed_sec": "0.98",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "Yes",
+      "cms_platform": "WordPress",
+      "copyright_year": "2026"
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Varsha Enterprises / CCTV Installation Services,\nSaw your website in Mumbai—looks solid! How does your team currently manage annual maintenance contracts (AMCs), warranty tracking, and technician dispatch?\n\nWe built a specialized operations panel for CCTV installers: https://atryasolutions.netlify.app/admin\nAutomates renewal alerts and job dispatch.\n\nWorth a quick 10-min look? - Atrya Solutions",
+      "email_subject": "AMC Renewals & Technician Dispatch Panel for Varsha Enterprises / CCTV Installation Services",
+      "email_body": "Hi Varsha Enterprises / CCTV Installation Services Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-16 00:01:33"
+  },
+  {
+    "place_id": "ChIJ1V7xQCpzuKURk04ymAUPHyY",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJ1V7xQCpzuKURk04ymAUPHyY",
+      "name": "Bharat Tech Security Solutions Shop for CCTV Camera and all Security Systems installation services",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "Shanti shopping center B wing B-108, near Ketki CHSL, Shanti Vihar, Mira Road East, Mira Bhayandar, Maharashtra 401107, India",
+      "pincode": "401107",
+      "city": "Mumbai",
+      "search_zone": "Mumbai",
+      "coordinates": {
+        "latitude": "19.2802982",
+        "longitude": "72.8571789"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=2746930814421978771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4.9",
+      "reviews": "41",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "093046 44046",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919304644046",
+      "whatsapp_click_to_chat": "https://wa.me/919304644046?text=Hi%20Bharat%20Tech%20Security%20Solutions%20Shop%20for%20CCTV%20Camera%20and%20all%20Security%20Systems%20installation%20services%2C%0ASaw%20your%20website%20in%20Mumbai%E2%80%94looks%20solid%21%20How%20does%20your%20team%20currently%20manage%20annual%20maintenance%20contracts%20%28AMCs%29%2C%20warranty%20tracking%2C%20and%20technician%20dispatch%3F%0A%0AWe%20built%20a%20specialized%20operations%20panel%20for%20CCTV%20installers%3A%20https%3A//atryasolutions.netlify.app/admin%0AAutomates%20renewal%20alerts%20and%20job%20dispatch.%0A%0AWorth%20a%20quick%2010-min%20look%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [
+        "+91 9304644046",
+        "+919304644046"
+      ],
+      "emails": [],
+      "website": "https://bharat-tech-security.grexa.site/",
+      "domain": "bharat-tech-security.grexa.site",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "Medium",
+      "need_score": 15,
+      "site_status": "healthy",
+      "segment": "amc_operations",
+      "audit_issues": "no online enquiry or quote form",
+      "ssl_status": "valid_https",
+      "mobile_friendly": "Yes",
+      "page_speed_sec": "0.87",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "Yes",
+      "cms_platform": "Custom / HTML",
+      "copyright_year": "2026"
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Bharat Tech Security Solutions Shop for CCTV Camera and all Security Systems installation services,\nSaw your website in Mumbai—looks solid! How does your team currently manage annual maintenance contracts (AMCs), warranty tracking, and technician dispatch?\n\nWe built a specialized operations panel for CCTV installers: https://atryasolutions.netlify.app/admin\nAutomates renewal alerts and job dispatch.\n\nWorth a quick 10-min look? - Atrya Solutions",
+      "email_subject": "AMC Renewals & Technician Dispatch Panel for Bharat Tech Security Solutions Shop for CCTV Camera and all Security Systems installation services",
+      "email_body": "Hi Bharat Tech Security Solutions Shop for CCTV Camera and all Security Systems installation services Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-16 00:01:33"
   },
   {
     "place_id": "ChIJGXum8gs9rjsRoJCCsTo1F5M",
