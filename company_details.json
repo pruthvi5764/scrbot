@@ -17818,6 +17818,65 @@
     "scraped_at": "2026-12-17 10:46:18"
   },
   {
+    "place_id": "ChIJLUznLbUlrjsRv3_C1ObnDrQ",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJLUznLbUlrjsRv3_C1ObnDrQ",
+      "name": "Advanced Security Solutions",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "108 Teacher’s Colony Nandaramaiahnapalya Nagarur Road Nelamangala, Taluk, Nagarur colony, Bengaluru, Nagarur, Karnataka 562123, India",
+      "pincode": "562123",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru Jayanagar",
+      "coordinates": {
+        "latitude": "13.0869957",
+        "longitude": "77.4231339"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=12974562555098988479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4.7",
+      "reviews": "3",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "098447 07374",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919844707374",
+      "whatsapp_click_to_chat": "https://wa.me/919844707374?text=Hi%20Advanced%20Security%20Solutions%2C%0ANoticed%20your%20security%20systems%20store%20in%20Bengaluru%20has%20strong%20footfall%2C%20but%20no%20dedicated%20web%20portal%20for%20wholesale%20and%20installer%20inquiries%21%0A%0AWe%20set%20up%20branded%20digital%20product%20catalogs%20with%20direct%20WhatsApp%20quote%20buttons%3A%0A%F0%9F%91%89%20Customer%20Website%3A%20https%3A//atryasolutions.netlify.app/%0A%F0%9F%91%89%20Warranty%20%26%20Technician%20Dispatch%20Admin%3A%20https%3A//atryasolutions.netlify.app/admin%0A%0AWorth%20a%20quick%2010-min%20walkthrough%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [],
+      "emails": [],
+      "website": "",
+      "domain": "",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "High",
+      "need_score": 100,
+      "site_status": "no_website",
+      "segment": "no_website",
+      "audit_issues": "No official website (relies only on directories or social media)",
+      "ssl_status": "none",
+      "mobile_friendly": "No",
+      "page_speed_sec": "0.0",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "None",
+      "copyright_year": ""
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Advanced Security Solutions,\nNoticed your security systems store in Bengaluru has strong footfall, but no dedicated web portal for wholesale and installer inquiries!\n\nWe set up branded digital product catalogs with direct WhatsApp quote buttons:\n👉 Customer Website: https://atryasolutions.netlify.app/\n👉 Warranty & Technician Dispatch Admin: https://atryasolutions.netlify.app/admin\n\nWorth a quick 10-min walkthrough? - Atrya Solutions",
+      "email_subject": "Online Dealer Catalog & Dispatch Panel for Advanced Security Solutions",
+      "email_body": "Hi Advanced Security Solutions Management,\n\nI came across your security systems store in Bengaluru. While you have great local reputation, potential buyers searching Google for CCTV wholesale pricing and package installation cannot find an official portal.\n\nWe build complete digital setups for security dealers:\n👉 Interactive Website with 1-click WhatsApp Quotes: https://atryasolutions.netlify.app/\n👉 Warranty & Technician Dispatch Admin: https://atryasolutions.netlify.app/admin\n\nCould we connect for a brief 10-minute walkthrough this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-21 11:30:59"
+  },
+  {
     "place_id": "ChIJEeVJTmUVrjsRGy_6nJzHAp8",
     "outreach_status": "PITCH_DRAFTED",
     "company_profile": {
@@ -22831,6 +22890,65 @@
       "email_body": "Hi G Brothers Digital Team,\n\nI was looking up security providers in Mumbai and tried visiting your website (floral-wood-62e6.gbothersdigital.workers.dev).\n\nI noticed visitors are running into an issue: website unreachable (ConnectionError). When customers see an error or security warning, they immediately go to a competitor.\n\nAt Atrya Solutions, we build high-converting websites for CCTV & security dealers:\n👉 Live Demo: https://atryasolutions.netlify.app/\n👉 Ops & AMC Panel: https://atryasolutions.netlify.app/admin\n\nWe'd love to offer a free revamp to get your digital presence fixed and capturing leads. Open for a brief 10-minute call this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
     },
     "scraped_at": "2026-12-16 00:01:33"
+  },
+  {
+    "place_id": "ChIJZYzq-o0jrjsRBYi3XAscmzg",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJZYzq-o0jrjsRBYi3XAscmzg",
+      "name": "Shivagowri Enterprises",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "29, 6th C cross, yallagamma layout, Doddabommasandra, Vidyaranyapura, Bengaluru, Karnataka 560097, India",
+      "pincode": "560097",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru Whitefield",
+      "coordinates": {
+        "latitude": "13.058898699999999",
+        "longitude": "77.5551128"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=4078884722639865861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "4.4",
+      "reviews": "23",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "090666 66797",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919066666797",
+      "whatsapp_click_to_chat": "https://wa.me/919066666797?text=Hi%20Shivagowri%20Enterprises%2C%0AChecked%20your%20website%20%28shivagowri.com%29%20in%20Bengaluru%20and%20noticed%20it%27s%20currently%20showing%20an%20issue%20%28website%20unreachable%20%28ConnectionError%29%29%2C%20causing%20potential%20customers%20to%20bounce%21%0A%0AWe%20build%20fast%2C%20secure%20mobile%20sites%20with%20instant%20WhatsApp%20quote%20buttons%3A%20https%3A//atryasolutions.netlify.app/%0AWe%27re%20offering%20a%20free%20revamp%20to%20get%20your%20site%20back%20to%20converting%20leads.%0A%0AOpen%20for%20a%20quick%2010-min%20chat%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [],
+      "emails": [],
+      "website": "http://www.shivagowri.com/",
+      "domain": "shivagowri.com",
+      "social_media": {
+        "facebook": "",
+        "instagram": "",
+        "linkedin": "",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "High",
+      "need_score": 85,
+      "site_status": "unreachable",
+      "segment": "broken_or_insecure",
+      "audit_issues": "website unreachable (ConnectionError)",
+      "ssl_status": "none",
+      "mobile_friendly": "No",
+      "page_speed_sec": "0.0",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "No",
+      "cms_platform": "None",
+      "copyright_year": ""
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Shivagowri Enterprises,\nChecked your website (shivagowri.com) in Bengaluru and noticed it's currently showing an issue (website unreachable (ConnectionError)), causing potential customers to bounce!\n\nWe build fast, secure mobile sites with instant WhatsApp quote buttons: https://atryasolutions.netlify.app/\nWe're offering a free revamp to get your site back to converting leads.\n\nOpen for a quick 10-min chat? - Atrya Solutions",
+      "email_subject": "Fixing Shivagowri Enterprises website (website unreachable (ConnectionError)) + Free Revamp",
+      "email_body": "Hi Shivagowri Enterprises Team,\n\nI was looking up security providers in Bengaluru and tried visiting your website (shivagowri.com).\n\nI noticed visitors are running into an issue: website unreachable (ConnectionError). When customers see an error or security warning, they immediately go to a competitor.\n\nAt Atrya Solutions, we build high-converting websites for CCTV & security dealers:\n👉 Live Demo: https://atryasolutions.netlify.app/\n👉 Ops & AMC Panel: https://atryasolutions.netlify.app/admin\n\nWe'd love to offer a free revamp to get your digital presence fixed and capturing leads. Open for a brief 10-minute call this week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2026-12-21 11:30:59"
   },
   {
     "place_id": "ChIJXXm2R2k8rjsRD7vpyKyK8hU",
