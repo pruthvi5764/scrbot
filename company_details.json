@@ -41621,6 +41621,72 @@
     "scraped_at": "2026-12-22 11:00:22"
   },
   {
+    "place_id": "ChIJt46IiIAVrjsRaUecq0_CCM0",
+    "outreach_status": "PITCH_DRAFTED",
+    "company_profile": {
+      "place_id": "ChIJt46IiIAVrjsRaUecq0_CCM0",
+      "name": "Venso Solutions Pvt Ltd",
+      "category": "CCTV & Security Systems Dealer",
+      "address": "Startup Park, Total Mall, Police Station, opposite to Madiwala, Sidharata Colony, Santhosapuram, Koramangala 2nd Block, Koramangala, Bengaluru, Karnataka 560068, India",
+      "pincode": "560068",
+      "city": "Bengaluru",
+      "search_zone": "Bengaluru Koramangala",
+      "coordinates": {
+        "latitude": "12.923143699999999",
+        "longitude": "77.6202301"
+      },
+      "google_maps_url": "https://maps.google.com/?cid=14774272225026262889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "rating": "5",
+      "reviews": "8",
+      "business_status": "OPERATIONAL"
+    },
+    "contacts": {
+      "primary_phone": "098802 85558",
+      "phone_type": "Mobile",
+      "whatsapp_number": "919880285558",
+      "whatsapp_click_to_chat": "https://wa.me/919880285558?text=Hi%20Venso%20Solutions%20Pvt%20Ltd%2C%0ASaw%20your%20website%20in%20Bengaluru%E2%80%94looks%20solid%21%20How%20does%20your%20team%20currently%20manage%20annual%20maintenance%20contracts%20%28AMCs%29%2C%20warranty%20tracking%2C%20and%20technician%20dispatch%3F%0A%0AWe%20built%20a%20specialized%20operations%20panel%20for%20CCTV%20installers%3A%20https%3A//atryasolutions.netlify.app/admin%0AAutomates%20renewal%20alerts%20and%20job%20dispatch.%0A%0AWorth%20a%20quick%2010-min%20look%3F%20-%20Atrya%20Solutions",
+      "alternate_phones": [
+        "+919880285558",
+        "6406146926",
+        "7366754035"
+      ],
+      "emails": [
+        "support@venso.in",
+        "you@example.com"
+      ],
+      "website": "https://venso.in/",
+      "domain": "venso.in",
+      "social_media": {
+        "facebook": "",
+        "instagram": "https://www.instagram.com/venso.in",
+        "linkedin": "https://www.linkedin.com/company/venso-solutions-private-limited/",
+        "youtube": "",
+        "twitter": ""
+      }
+    },
+    "digital_audit": {
+      "lead_priority": "Medium",
+      "need_score": 15,
+      "site_status": "healthy",
+      "segment": "amc_operations",
+      "audit_issues": "no online enquiry or quote form",
+      "ssl_status": "valid_https",
+      "mobile_friendly": "Yes",
+      "page_speed_sec": "0.65",
+      "has_enquiry_form": "No",
+      "has_whatsapp_widget": "Yes",
+      "cms_platform": "Custom / HTML",
+      "copyright_year": "2027"
+    },
+    "outreach_pack": {
+      "outreach_status": "PITCH_DRAFTED",
+      "whatsapp_pitch": "Hi Venso Solutions Pvt Ltd,\nSaw your website in Bengaluru—looks solid! How does your team currently manage annual maintenance contracts (AMCs), warranty tracking, and technician dispatch?\n\nWe built a specialized operations panel for CCTV installers: https://atryasolutions.netlify.app/admin\nAutomates renewal alerts and job dispatch.\n\nWorth a quick 10-min look? - Atrya Solutions",
+      "email_subject": "AMC Renewals & Technician Dispatch Panel for Venso Solutions Pvt Ltd",
+      "email_body": "Hi Venso Solutions Pvt Ltd Team,\n\nI came across your website and wanted to reach out. Your digital presence is well established!\n\nMost established security dealers tell us that as installation volume grows, tracking AMC maintenance renewals, warranty dates, and technician schedules on spreadsheets becomes chaotic.\n\nWe built an operations panel specifically for CCTV and security teams: https://atryasolutions.netlify.app/admin\nIt automates service reminders, tracks jobs, and keeps contract renewals on schedule.\n\nWould you be open to a quick 10-minute walkthrough to see if it saves your team hours every week?\n\nBest regards,\nAtrya Solutions (WhatsApp/Call: +919353489736)\n\nReply STOP and I won't contact you again."
+    },
+    "scraped_at": "2027-01-02 11:05:41"
+  },
+  {
     "place_id": "ChIJGXum8gs9rjsRoJCCsTo1F5M",
     "outreach_status": "PITCH_DRAFTED",
     "company_profile": {
